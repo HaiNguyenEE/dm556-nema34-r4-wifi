@@ -30,6 +30,10 @@ and an **acceleration slider**, with a live position/RPM readout. Under the hood
 timer ISR generates STEP/DIR pulses through a phase accumulator, and a trapezoidal ramp
 handles smooth starts, stops, and direction reversals.
 
+<div align="center">
+<img src="webui.png" alt="Web control interface: run/stop, angle move, jog, speed and acceleration sliders, live status" width="330">
+</div>
+
 ## Hardware
 
 <table>
