@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1085 699.74">
+  <!-- Generator: Adobe Illustrator 29.8.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 2)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19, .st20, .st21 {
+        isolation: isolate;
+      }
+
+      .st0, .st6 {
+        fill: #8a6a3a;
+      }
+
+      .st0, .st6, .st10, .st11, .st12, .st15, .st20 {
+        font-family: ArialMT, Arial;
+      }
+
+      .st0, .st12, .st20 {
+        font-size: 10.5px;
+      }
+
+      .st1 {
+        font-size: 21px;
+      }
+
+      .st1, .st2, .st3, .st4, .st5, .st7, .st8, .st9, .st13, .st14, .st22, .st16, .st17, .st18, .st21 {
+        font-family: Arial-BoldMT, Arial;
+        font-weight: 700;
+      }
+
+      .st1, .st3, .st9, .st15, .st23 {
+        fill: #1a1d2e;
+      }
+
+      .st24, .st25, .st26, .st27, .st28, .st29 {
+        fill: none;
+        stroke-width: 3px;
+      }
+
+      .st24, .st30 {
+        stroke: #c0392b;
+      }
+
+      .st25 {
+        stroke: #333;
+      }
+
+      .st26 {
+        stroke: #d4a017;
+      }
+
+      .st2, .st3, .st21 {
+        font-size: 13px;
+      }
+
+      .st2, .st18 {
+        fill: #1565c0;
+      }
+
+      .st27 {
+        stroke: #2e7d32;
+      }
+
+      .st4 {
+        fill: #2e7d32;
+      }
+
+      .st4, .st5, .st7, .st8, .st11, .st13, .st15, .st19 {
+        font-size: 12.5px;
+      }
+
+      .st31 {
+        fill: #fdf2e9;
+      }
+
+      .st31, .st28 {
+        stroke: #e8890c;
+      }
+
+      .st31, .st30, .st32, .st33 {
+        stroke-width: 2px;
+      }
+
+      .st5 {
+        fill: #b8860b;
+      }
+
+      .st6, .st10 {
+        font-size: 11px;
+      }
+
+      .st7, .st10, .st11 {
+        fill: #5b6472;
+      }
+
+      .st8, .st16, .st19, .st21 {
+        fill: #c0392b;
+      }
+
+      .st30 {
+        fill: #fdeaea;
+      }
+
+      .st34 {
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+      }
+
+      .st29 {
+        stroke: #9aa0b5;
+      }
+
+      .st9 {
+        font-size: 14px;
+      }
+
+      .st12 {
+        fill: #555;
+      }
+
+      .st32 {
+        fill: #f0eafc;
+        stroke: #6a1b9a;
+      }
+
+      .st13, .st17 {
+        fill: #6a1b9a;
+      }
+
+      .st14 {
+        fill: #c0700a;
+        font-size: 16px;
+      }
+
+      .st16, .st17, .st18 {
+        font-size: 15px;
+      }
+
+      .st33 {
+        fill: #eaf1fb;
+        stroke: #1565c0;
+      }
+
+      .st20 {
+        fill: #6a4b86;
+      }
+
+      .st35 {
+        fill: #333;
+      }
+    </style>
+  </defs>
+  <text class="st1" transform="translate(238.21 38.95)"><tspan x="0" y="0">Wiring — UNO R4 WiFi → DM556 → MOT-I-81618 (NEMA 34)</tspan></text>
+  <text class="st11" transform="translate(447.56 58.95)"><tspan x="0" y="0">1.8° · 3 A/phase · bipolar 4-wire</tspan></text>
+  <rect class="st33" x="85.18" y="123.95" width="200" height="245" rx="12" ry="12"/>
+  <text class="st18" transform="translate(156.43 151.95)"><tspan x="0" y="0">Arduino</tspan></text>
+  <text class="st2" transform="translate(145.15 170.95)"><tspan x="0" y="0">UNO R4 WiFi</tspan></text>
+  <text class="st10" transform="translate(140.24 194.95)"><tspan x="0" y="0">(powered by USB)</tspan></text>
+  <g>
+    <text class="st9" transform="translate(206.27 223.95)"><tspan x="0" y="0">D3 · STEP</tspan></text>
+    <text class="st9" transform="translate(218.73 258.95)"><tspan x="0" y="0">D4 · DIR</tspan></text>
+    <text class="st9" transform="translate(213.28 293.95)"><tspan x="0" y="0">D5 · ENA</tspan></text>
+    <text class="st9" transform="translate(242.07 333.95)"><tspan x="0" y="0">GND</tspan></text>
+  </g>
+  <g>
+    <circle class="st23" cx="285.18" cy="218.95" r="4"/>
+    <circle class="st23" cx="285.18" cy="253.95" r="4"/>
+    <circle class="st23" cx="285.18" cy="288.95" r="4"/>
+    <circle class="st23" cx="285.18" cy="328.95" r="4"/>
+  </g>
+  <rect class="st31" x="475.18" y="98.95" width="220" height="390" rx="12" ry="12"/>
+  <text class="st14" transform="translate(534.04 126.95)"><tspan x="0" y="0">DM556 Driver</tspan></text>
+  <text class="st6" transform="translate(539.94 144.95)"><tspan x="0" y="0">bipolar · microstep</tspan></text>
+  <g>
+    <text class="st3" transform="translate(489.18 177.95)"><tspan x="0" y="0">PUL+</tspan></text>
+    <text class="st3" transform="translate(489.18 207.95)"><tspan x="0" y="0">PUL−</tspan></text>
+    <text class="st3" transform="translate(489.18 242.95)"><tspan x="0" y="0">DIR+</tspan></text>
+    <text class="st3" transform="translate(489.18 272.95)"><tspan x="0" y="0">DIR−</tspan></text>
+    <text class="st3" transform="translate(489.18 307.95)"><tspan x="0" y="0">ENA+</tspan></text>
+    <text class="st3" transform="translate(489.18 337.95)"><tspan x="0" y="0">ENA−</tspan></text>
+  </g>
+  <g>
+    <circle class="st23" cx="475.18" cy="173.95" r="4"/>
+    <circle class="st23" cx="475.18" cy="203.95" r="4"/>
+    <circle class="st23" cx="475.18" cy="238.95" r="4"/>
+    <circle class="st23" cx="475.18" cy="268.95" r="4"/>
+    <circle class="st23" cx="475.18" cy="303.95" r="4"/>
+    <circle class="st23" cx="475.18" cy="333.95" r="4"/>
+  </g>
+  <g>
+    <text class="st3" transform="translate(664.91 177.95)"><tspan x="0" y="0">+V</tspan></text>
+    <text class="st3" transform="translate(652.29 212.95)"><tspan x="0" y="0">GND</tspan></text>
+    <text class="st3" transform="translate(664.2 317.95)"><tspan x="0" y="0">A+</tspan></text>
+    <text class="st3" transform="translate(664.2 352.95)"><tspan x="0" y="0">A−</tspan></text>
+    <text class="st3" transform="translate(664.2 407.95)"><tspan x="0" y="0">B+</tspan></text>
+    <text class="st3" transform="translate(664.2 442.95)"><tspan x="0" y="0">B−</tspan></text>
+  </g>
+  <g>
+    <circle class="st23" cx="695.18" cy="173.95" r="4"/>
+    <circle class="st23" cx="695.18" cy="208.95" r="4"/>
+    <circle class="st23" cx="695.18" cy="313.95" r="4"/>
+    <circle class="st23" cx="695.18" cy="348.95" r="4"/>
+    <circle class="st23" cx="695.18" cy="403.95" r="4"/>
+    <circle class="st23" cx="695.18" cy="438.95" r="4"/>
+  </g>
+  <rect class="st30" x="835.18" y="128.95" width="160" height="110" rx="12" ry="12"/>
+  <text class="st16" transform="translate(865.58 158.95)"><tspan x="0" y="0">Power Supply</tspan></text>
+  <text class="st21" transform="translate(858.5 178.95)"><tspan x="0" y="0">36–48 V DC (≤50V)</tspan></text>
+  <g>
+    <text class="st3" transform="translate(851.18 207.95)"><tspan x="0" y="0">+V</tspan></text>
+    <text class="st3" transform="translate(851.18 227.95)"><tspan x="0" y="0">0V</tspan></text>
+  </g>
+  <g>
+    <circle class="st23" cx="835.18" cy="203.95" r="4"/>
+    <circle class="st23" cx="835.18" cy="223.95" r="4"/>
+  </g>
+  <rect class="st32" x="835.18" y="293.95" width="160" height="180" rx="12" ry="12"/>
+  <text class="st17" transform="translate(861.97 272.95)"><tspan x="0" y="0">Stepper Motor</tspan></text>
+  <text class="st20" transform="translate(855.03 290.95)"><tspan x="0" y="0">MOT-I-81618 · NEMA 34</tspan></text>
+  <g>
+    <text class="st8" transform="translate(851.18 317.95)"><tspan x="0" y="0">A+ RED</tspan></text>
+    <text class="st7" transform="translate(851.18 352.95)"><tspan x="0" y="0">A− WHT</tspan></text>
+    <text class="st5" transform="translate(851.18 407.95)"><tspan x="0" y="0">B+ YEL</tspan></text>
+    <text class="st4" transform="translate(851.18 442.95)"><tspan x="0" y="0">B− GRN</tspan></text>
+  </g>
+  <g>
+    <circle class="st23" cx="835.18" cy="313.95" r="4"/>
+    <circle class="st23" cx="835.18" cy="348.95" r="4"/>
+    <circle class="st23" cx="835.18" cy="403.95" r="4"/>
+    <circle class="st23" cx="835.18" cy="438.95" r="4"/>
+  </g>
+  <path class="st28" d="M285.18,218.95h120v-45h70"/>
+  <path class="st26" d="M285.18,253.95h105v-15h85"/>
+  <path class="st27" d="M285.18,288.95h90v15h100"/>
+  <path class="st25" d="M285.18,328.95h70v-125h120"/>
+  <path class="st25" d="M355.18,268.95h120"/>
+  <path class="st25" d="M355.18,333.95h120"/>
+  <circle class="st35" cx="355.18" cy="268.95" r="3.5"/>
+  <circle class="st35" cx="355.18" cy="333.95" r="3.5"/>
+  <text class="st0" transform="translate(315.18 210.95)"><tspan x="0" y="0">STEP</tspan></text>
+  <text class="st12" transform="translate(315.18 360.95)"><tspan x="0" y="0">GND bus → PUL− / DIR− / ENA−</tspan></text>
+  <path class="st24" d="M695.18,173.95h70v30h70"/>
+  <path class="st25" d="M695.18,208.95h55v15h85"/>
+  <path class="st24" d="M695.18,313.95h140"/>
+  <path class="st29" d="M695.18,348.95h140"/>
+  <path class="st26" d="M695.18,403.95h140"/>
+  <path class="st27" d="M695.18,438.95h140"/>
+  <text class="st13" transform="translate(69.18 545.05)"><tspan x="0" y="0">Coils (datasheet): RED→A+ · WHT→A− | YEL→B+ · GRN→B−</tspan></text>
+  <text class="st19" transform="translate(69.18 567.05)"><tspan class="st34" x="0" y="0">⚠</tspan><tspan class="st22" x="6.25" y="0" xml:space="preserve"> DM556 is opto-isolated — keep Arduino GND separate from PSU 0V (do NOT join them).</tspan></text>
+  <text class="st15" transform="translate(69.18 589.05)"><tspan x="0" y="0">DIP: current = 3.0 A RMS (≈4.2 A peak) · microstep 1/16 = 3200 pulses/rev (matches STEPS_PER_REV).</tspan></text>
+  <text class="st15" transform="translate(69.18 611.05)"><tspan x="0" y="0">Supply: 36–48 V DC recommended for this NEMA 34 (24 V works but weaker at speed). Stay ≤ 50 V.</tspan></text>
+  <text class="st11" transform="translate(69.18 633.05)"><tspan x="0" y="0">If it only buzzes: swap A+ ↔ A− (one coil). Signals are 5 V, common-cathode; ENA optional.</tspan></text>
+</svg>
